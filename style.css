@@ -1,0 +1,54 @@
+/* Основні стилі */
+body {
+margin: 0;
+font-family: 'Rubik', sans-serif;
+background: linear-gradient(135deg, #ffe4f2, #ffd4b2);
+color: #2b2d42;
+}
+header {
+background: rgba(255, 255, 255, 0.85);
+padding: 1rem;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+nav a {
+margin: 0 10px;
+text-decoration: none;
+color: #2b2d42;
+font-weight: 600;
+}
+nav a.active {
+border-bottom: 2px solid #ff7eb3;
+}
+.hero {
+text-align: center;
+padding: 3rem 1rem;
+}
+.btn {
+display: inline-block;
+background: #ff7eb3;
+color: white;
+padding: 10px 20px;
+border-radius: 12px;
+text-decoration: none;
+margin-top: 1rem;
+}
+footer {
+text-align: center;
+padding: 1rem;
+background: rgba(255,255,255,0.85);
+margin-top: 3rem;
+}
+.gallery .grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 1rem;
+padding: 2rem;
+}
+.card {
+background: white;
+border-radius: 10px;
+padding: 2rem;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
